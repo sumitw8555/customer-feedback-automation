@@ -1,0 +1,63 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Share your experience and help us make every interaction better.">
+  <title>Feedback Studio | Share your experience</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav wrap">
+      <a class="brand" href="#top" aria-label="Feedback Studio home"><span class="brand-icon" aria-hidden="true">✳</span> Feedback Studio</a>
+      <a class="nav-link" href="#feedback-form">Share feedback <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="top" class="wrap layout">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="eyebrow"><span class="dot"></span> CUSTOMER EXPERIENCE</div>
+      <h1 id="page-title">Your voice shapes <span>what’s next.</span></h1>
+      <p class="lead">Tell us about your experience. Your feedback helps us improve and makes every interaction better.</p>
+      <div class="illustration" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="quote-card"><span class="quote-mark">“</span><div class="quote-lines"><i></i><i></i><i></i></div></div>
+        <div class="spark">✦</div>
+      </div>
+      <div class="trust"><span class="trust-icon" aria-hidden="true">✓</span><div><strong>Made for listening</strong><p>We use your details to review your feedback and respond.</p></div></div>
+    </section>
+    <section class="form-card" id="feedback-form" aria-labelledby="form-title">
+      <div class="form-kicker">FEEDBACK FORM</div>
+      <h2 id="form-title">Share your experience</h2>
+      <p class="form-description">All fields are required.</p>
+      <form id="feedback" novalidate>
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" autocomplete="name" maxlength="100" placeholder="e.g. Alex Morgan" required aria-describedby="fullName-error">
+          <span class="field-error" id="fullName-error"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required aria-describedby="email-error">
+          <span class="field-error" id="email-error"></span>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+1 555 123 4567" required aria-describedby="phone-error">
+          <span class="field-error" id="phone-error"></span>
+        </div>
+        <div class="field">
+          <label for="feedbackText">Feedback</label>
+          <textarea id="feedbackText" name="feedbackText" rows="4" maxlength="2000" placeholder="What went well? What could we improve?" required aria-describedby="feedbackText-error"></textarea>
+          <span class="field-error" id="feedbackText-error"></span>
+        </div>
+        <button id="submit" type="submit"><span class="spinner" hidden></span><span id="button-label">Submit feedback</span><span class="arrow" aria-hidden="true">→</span></button>
+        <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer">Feedback Studio <span>·</span> Customer experience</footer>
+</body>
+</html>
